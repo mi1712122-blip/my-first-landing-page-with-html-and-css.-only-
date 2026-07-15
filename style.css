@@ -1,0 +1,319 @@
+*{
+    padding: 0%;
+    box-sizing: border-box;
+    margin: 0%;
+}
+/* navbar section */
+
+#navbr{
+    height: 15vh;
+    width: 100vw;
+    background-color: #e2e5ee;
+    border-radius: 10px;
+    justify-content: space-between;
+    
+}
+#section{
+    color: red;
+    font-size: 35px;
+    padding: 20px;
+    
+    
+    
+    align-items: center;
+
+}
+
+
+
+
+#list{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    color: red;
+    list-style: none;
+    gap: 20px;
+    
+}
+
+/* hero section */
+#hero{
+    width: 100vw;
+    height: 80vh;
+    background-position: center;
+    padding: 100px;
+    background-size: cover;
+    background-image: url(./img/luca-micheli-ruWkmt3nU58-unsplash.jpg);
+}
+#landing{
+    color: aliceblue;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 65px;
+    padding-top: 30px;
+
+}
+
+
+#heropara{
+    color: aliceblue;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    
+    font-size: 50px;
+
+}
+
+#btndev{
+    text-align:center;
+    margin-top:30px;
+    display: flex;
+    justify-content: center;
+}
+
+.btn{
+    background:#4a80d8;
+    color:white;
+    padding: 20px 40px;
+    border: radius 10px;
+    border:none;
+    cursor:grab;
+    transition: 0.5em;
+    font-size: 35px;
+    border-radius: 10px;
+    
+}
+
+.btn:hover{
+    background-color:#c2552a;
+    transform:translateY(-9px);
+}
+
+
+
+/* Third feature section */
+#fsection{
+    height: 70vh;
+    font-size: 20px;
+width: 100vw;
+background-color: #79a7cf;
+}
+#fheading{
+color: rgb(240, 226, 219);
+justify-content: center;
+align-items: center;
+font-size: 65px;
+display: flex;
+padding: 100px;
+
+}
+#fcontainer{
+    color: rgb(80, 11, 11);
+    border-radius: 50px;
+    border-color: rgb(132, 122, 223);
+    display: flex;
+justify-content: center;
+align-items: center;
+
+}
+#seconddiv{
+    width: 80vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    
+}
+
+
+.fhed{
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.ficon{
+    border-radius: 50px;
+    background-color: #f6faf7;
+    width: 100px;
+    padding: 30px;
+}
+/* about us ... */
+
+
+/* ===========================
+        ABOUT SECTION
+=========================== */
+
+#about{
+    width: 80%;
+    margin: 80px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 60px;
+}
+
+/* Left Side */
+
+.about-image{
+    width: 50%;
+}
+
+.about-image img{
+    width: 99%;
+    display: block;
+}
+
+/* Right Side */
+
+.about-content{
+    width: 50%;
+}
+
+.about-content h2{
+    font-size: 65px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.underline{
+    width: 80px;
+    height: 4px;
+    background-color: #7e94ca;
+    margin-bottom: 30px;
+}
+
+.about-content p{
+    color: #666;
+    font-size: 25px;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+
+.about-content h3{
+    font-size: 34px;
+    color: #222;
+    margin: 40px 0 25px;
+}
+
+/* List */
+
+.about-list{
+    display: flex;
+    gap: 80px;
+}
+
+.about-list ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.about-list li{
+    font-size: 17px;
+    color: #666;
+    margin-bottom: 18px;
+}
+
+
+
+
+/* our services section */
+#services{
+    background-color: #879fdb;
+
+}
+#servicestitle{
+  font-size: 55px;
+  font-style: oblique;
+  padding: 20px;
+
+
+}
+#servicestext{
+    font-size: 20px;
+
+}
+
+#services{
+    padding:100px 10%;
+    text-align:center;
+    
+
+#divcontainer{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px;
+    margin-top:60px;
+
+.service-card{
+    padding:30px;
+}
+
+.servicei{
+    font-size:35px;
+    width:80px;
+    height:80px;
+    line-height:80px;
+    border-radius:50%;
+    background:#4f46e5;
+    color:white;
+    margin-bottom:20px;
+}
+
+.serviceh{
+
+    margin-bottom:15px;
+}
+
+.service-card p{
+    color:#666;
+    line-height:1.6;
+
+}
+.divservices{
+    align-items: center;
+    display: grid;
+    justify-content: center;
+   gap: 10px;
+}
+
+.icon {
+ border-radius: 50px;
+ background-color: #ddf8e3;
+ width: 100px;
+ padding: 30px;
+}
+.section-text{
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+
+/* GET IN TOCH  */
+/* GET IN TOUCH */
+
+
+
+#getintouchone{
+    width: 100%;
+    height: 100%;
+    background-color: #ddf8e3;
+
+
+}
+#getintouchtwo{
+    color: red;
+
+}
+.btntwo{
+    color: red;
+}
+  /* get in touch */
+  #getintouchone{
+    width: 100vw;
+    height: 70vh;
+    background-color: #ddf8e3;
+  }
