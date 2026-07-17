@@ -292,28 +292,3 @@ align-items: center;
     padding-top: 20px;
 }
 
-/* GET IN TOCH  */
-/* GET IN TOUCH */
-
-
-
-#getintouchone{
-    width: 100%;
-    height: 100%;
-    background-color: #ddf8e3;
-
-
-}
-#getintouchtwo{
-    color: red;
-
-}
-.btntwo{
-    color: red;
-}
-  /* get in touch */
-  #getintouchone{
-    width: 100vw;
-    height: 70vh;
-    background-color: #ddf8e3;
-  }
